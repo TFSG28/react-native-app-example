@@ -1,0 +1,10 @@
+fastapi>=0.95.0
+uvicorn>=0.21.1
+sqlalchemy>=2.0.0
+pydantic>=1.10.7
+python-dotenv>=1.0.0
+# For MySQL
+pymysql>=1.0.3
+cryptography>=40.0.0
+# For development
+pytest>=7.3.1 
